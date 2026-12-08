@@ -8,7 +8,6 @@
         "media"
       ],
       "link_type": "website",
-      "pdf": "",
       "url": "https://aiode.com/",
       "visible": true
     },
@@ -21,7 +20,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/allset.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -33,7 +31,6 @@
         "media"
       ],
       "link_type": "website",
-      "pdf": "",
       "url": "https://www.arcanainstruments.com/",
       "visible": true
     },
@@ -47,7 +44,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/bettear.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -59,7 +55,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/echo-hear.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -71,7 +66,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/firewave.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -83,7 +77,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/idarbuka.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -94,7 +87,6 @@
         "industry"
       ],
       "link_type": "website",
-      "pdf": "",
       "url": "https://www.insignito.com/",
       "visible": true
     },
@@ -107,7 +99,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/iovis.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -119,7 +110,6 @@
         "industry"
       ],
       "link_type": "website",
-      "pdf": "",
       "url": "https://www.mappo.world/",
       "visible": true
     },
@@ -132,7 +122,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/mikagu.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -144,7 +133,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/multikol.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -155,7 +143,6 @@
         "media"
       ],
       "link_type": "website",
-      "pdf": "",
       "url": "https://www.musicalbeings.com/",
       "visible": true
     },
@@ -168,7 +155,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/mypart.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -180,7 +166,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/myvoice-ai.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -192,7 +177,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/narrahive.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -203,7 +187,6 @@
         "health"
       ],
       "link_type": "website",
-      "pdf": "",
       "url": "https://www.neurofi.audio/",
       "visible": true
     },
@@ -216,7 +199,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/neurosteer.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -227,7 +209,6 @@
         "health"
       ],
       "link_type": "website",
-      "pdf": "",
       "url": "https://www.rubato.life/",
       "visible": true
     },
@@ -239,7 +220,6 @@
         "media"
       ],
       "link_type": "website",
-      "pdf": "",
       "url": "https://safariaudio.com/",
       "visible": true
     },
@@ -250,9 +230,9 @@
       "themes": [
         "media"
       ],
-      "link_type": "pdf",
+      "link_type": "website",
       "pdf": "pdfs/snip.pdf",
-      "url": "",
+      "url": "https://www.meetsnip.com/",
       "visible": true
     },
     {
@@ -264,7 +244,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/solcme.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -276,7 +255,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/sonic-edge.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -289,7 +267,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/spectants.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -301,7 +278,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/sponja.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -313,7 +289,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/staga.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -326,7 +301,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/tuneme.pdf",
-      "url": "",
       "visible": true
     },
     {
@@ -339,7 +313,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/william.pdf",
-      "url": "",
       "visible": true
     }
   ]
