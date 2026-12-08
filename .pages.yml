@@ -22,62 +22,70 @@ content:
     label: Startups
     type: file
     path: site/data/companies.json
-    list: true
     fields:
-      - name: name
-        label: Company name
-        type: string
-        required: true
-      - name: logo
-        label: Logo
-        type: image
-        description: PNG, SVG or JPG on a white or transparent background, about 600 px wide and under 1 MB.
-        options:
-          media: logos
-      - name: description
-        label: Short description
-        type: string
-        description: One line in English, up to 90 characters. Shown under the logo.
-        options:
-          maxlength: 90
-      - name: themes
-        label: Themes
-        type: select
-        description: Pick the main theme. Add a second only when the company clearly fits both.
-        options:
-          multiple: true
-          max: 2
-          values:
-            - { value: health, label: "Health & Wellbeing" }
-            - { value: media, label: "Media & Entertainment" }
-            - { value: industry, label: "Deep Tech & Industry" }
-      - name: link_type
-        label: Clicking the logo opens
-        type: select
-        default: pdf
-        options:
-          values:
-            - { value: pdf, label: "The one-pager (PDF) on its own page" }
-            - { value: website, label: "The company website, in a new tab" }
-      - name: pdf
-        label: One-pager (PDF)
-        type: file
-        description: Needed when clicking opens the one-pager.
-        options:
-          media: pdfs
-          extensions: [pdf]
-      - name: url
-        label: Website
-        type: string
-        description: Full address starting with https:// (needed when clicking opens the website; optional otherwise).
-        pattern:
-          regex: '^(https?://\S+)?$'
-          message: Start the address with https://
-      - name: visible
-        label: Show on the page
-        type: boolean
-        default: true
-        description: Turn off to hide a company without deleting it.
+      - name: companies
+        label: Startups
+        description: Click a company to open it. Drag to reorder (used when Page settings > Order is set to manual).
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+            - name: name
+              label: Company name
+              type: string
+              required: true
+            - name: logo
+              label: Logo
+              type: image
+              description: PNG, SVG or JPG on a white or transparent background, about 600 px wide and under 1 MB.
+              options:
+                media: logos
+            - name: description
+              label: Short description
+              type: string
+              description: One line in English, up to 90 characters. Shown under the logo.
+              options:
+                maxlength: 90
+            - name: themes
+              label: Themes
+              type: select
+              description: Pick the main theme. Add a second only when the company clearly fits both.
+              options:
+                multiple: true
+                max: 2
+                values:
+                  - { value: health, label: "Health & Wellbeing" }
+                  - { value: media, label: "Media & Entertainment" }
+                  - { value: industry, label: "Deep Tech & Industry" }
+            - name: link_type
+              label: Clicking the logo opens
+              type: select
+              default: pdf
+              options:
+                values:
+                  - { value: pdf, label: "The one-pager (PDF) on its own page" }
+                  - { value: website, label: "The company website, in a new tab" }
+            - name: pdf
+              label: One-pager (PDF)
+              type: file
+              description: Needed when clicking opens the one-pager.
+              options:
+                media: pdfs
+                extensions: [pdf]
+            - name: url
+              label: Website
+              type: string
+              description: Full address starting with https:// (needed when clicking opens the website; optional otherwise).
+              pattern:
+                regex: '^(https?://\S+)?$'
+                message: Start the address with https://
+            - name: visible
+              label: Show on the page
+              type: boolean
+              default: true
+              description: Turn off to hide a company without deleting it.
 
   - name: settings
     label: Page settings

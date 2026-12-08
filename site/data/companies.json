@@ -1,344 +1,346 @@
-[
-  {
-    "name": "Aiode",
-    "logo": "logos/aiode.png",
-    "description": "AI music studio built on licensed models of real session players",
-    "themes": [
-      "media"
-    ],
-    "link_type": "website",
-    "pdf": "",
-    "url": "https://aiode.com/",
-    "visible": true
-  },
-  {
-    "name": "AllSet",
-    "logo": "logos/allset.png",
-    "description": "Operating system for live events, connecting production, artists and vendors",
-    "themes": [
-      "media"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/allset.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Arcana",
-    "logo": "logos/arcana.png",
-    "description": "Adaptive instruments that let people with disabilities play music",
-    "themes": [
-      "health",
-      "media"
-    ],
-    "link_type": "website",
-    "pdf": "",
-    "url": "https://www.arcanainstruments.com/",
-    "visible": true
-  },
-  {
-    "name": "Bettear",
-    "logo": "logos/bettear.png",
-    "description": "Venue audio streamed to phones and tuned by AI to each listener's hearing",
-    "themes": [
-      "health",
-      "media"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/bettear.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Echo Hear",
-    "logo": "logos/echo-hear.jpeg",
-    "description": "AI audiologist that runs clinical hearing tests in any room",
-    "themes": [
-      "health"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/echo-hear.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Firewave",
-    "logo": "logos/firewave.png",
-    "description": "Acoustic sensors that detect wildfires by their sound",
-    "themes": [
-      "industry"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/firewave.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "iDarbuka",
-    "logo": "logos/idarbuka.png",
-    "description": "Electronic darbuka with silent practice and AI-guided learning",
-    "themes": [
-      "media"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/idarbuka.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Insignito",
-    "logo": "logos/insignito.png",
-    "description": "Acoustic drone detection and quiet propeller technology",
-    "themes": [
-      "industry"
-    ],
-    "link_type": "website",
-    "pdf": "",
-    "url": "https://www.insignito.com/",
-    "visible": true
-  },
-  {
-    "name": "iovis",
-    "logo": "logos/iovis.png",
-    "description": "Platform for venues and hosts to find, book and promote live music",
-    "themes": [
-      "media"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/iovis.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Mappo",
-    "logo": "logos/mappo.png",
-    "description": "Location-based AI stories for drivers and travelers",
-    "themes": [
-      "media",
-      "industry"
-    ],
-    "link_type": "website",
-    "pdf": "",
-    "url": "https://www.mappo.world/",
-    "visible": true
-  },
-  {
-    "name": "MikaGu",
-    "logo": "logos/mikagu.png",
-    "description": "Acoustic AI monitoring for predictive maintenance of critical equipment",
-    "themes": [
-      "industry"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/mikagu.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Multikol",
-    "logo": "logos/multikol.png",
-    "description": "Voice biometrics and real-time deepfake detection",
-    "themes": [
-      "industry"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/multikol.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Musical Beings",
-    "logo": "logos/musical-beings.png",
-    "description": "Tembo, a hands-on magnetic drum machine and sampler",
-    "themes": [
-      "media"
-    ],
-    "link_type": "website",
-    "pdf": "",
-    "url": "https://www.musicalbeings.com/",
-    "visible": true
-  },
-  {
-    "name": "MyPart",
-    "logo": "logos/mypart.png",
-    "description": "Large Music Model that matches songs to images, video and text",
-    "themes": [
-      "media"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/mypart.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "MyVoice AI",
-    "logo": "logos/myvoice-ai.png",
-    "description": "AI-powered communication platform for non-verbal people",
-    "themes": [
-      "health"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/myvoice-ai.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "NarraHive",
-    "logo": "logos/narrahive.png",
-    "description": "AI that finds the story in raw video footage before editing starts",
-    "themes": [
-      "media"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/narrahive.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "NeuroFi",
-    "logo": "logos/neurofi.png",
-    "description": "Real-time audio processing that supports focus and calm",
-    "themes": [
-      "health"
-    ],
-    "link_type": "website",
-    "pdf": "",
-    "url": "https://www.neurofi.audio/",
-    "visible": true
-  },
-  {
-    "name": "Neurosteer",
-    "logo": "logos/neurosteer.jpg",
-    "description": "Single-electrode EEG brain assessment guided by sound and music",
-    "themes": [
-      "health"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/neurosteer.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Rubato",
-    "logo": "logos/rubato.png",
-    "description": "Music interventions personalized by biometrics for dementia care",
-    "themes": [
-      "health"
-    ],
-    "link_type": "website",
-    "pdf": "",
-    "url": "https://www.rubato.life/",
-    "visible": true
-  },
-  {
-    "name": "Safari Audio",
-    "logo": "logos/safari-audio.png",
-    "description": "Audio plugins and virtual instruments for producers",
-    "themes": [
-      "media"
-    ],
-    "link_type": "website",
-    "pdf": "",
-    "url": "https://safariaudio.com/",
-    "visible": true
-  },
-  {
-    "name": "Snip",
-    "logo": "logos/snip.png",
-    "description": "Structured feedback for music creators from industry mentors",
-    "themes": [
-      "media"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/snip.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "SolCme",
-    "logo": "logos/solcme.png",
-    "description": "Camera-based remote rehabilitation platform",
-    "themes": [
-      "health"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/solcme.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Sonic Edge",
-    "logo": "logos/sonic-edge.png",
-    "description": "Chip-scale micro speakers for earbuds, smart glasses and phones",
-    "themes": [
-      "industry"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/sonic-edge.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Spectants",
-    "logo": "logos/spectants.png",
-    "description": "Point-of-care diagnostics with an acoustic wave sensor",
-    "themes": [
-      "health",
-      "industry"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/spectants.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Sponja",
-    "logo": "logos/sponja.png",
-    "description": "AI that turns B2B webinars into sales pipeline",
-    "themes": [
-      "media"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/sponja.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "Staga",
-    "logo": "logos/staga.png",
-    "description": "Music-based cognitive rehabilitation with a clinician dashboard",
-    "themes": [
-      "health"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/staga.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "TuneMe",
-    "logo": "logos/tuneme.png",
-    "description": "Voice-based stress detection with calming acoustic regulation",
-    "themes": [
-      "health",
-      "industry"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/tuneme.pdf",
-    "url": "",
-    "visible": true
-  },
-  {
-    "name": "William",
-    "logo": "logos/william.png",
-    "description": "AI that softens specific trigger sounds in real time",
-    "themes": [
-      "health",
-      "industry"
-    ],
-    "link_type": "pdf",
-    "pdf": "pdfs/william.pdf",
-    "url": "",
-    "visible": true
-  }
-]
+{
+  "companies": [
+    {
+      "name": "Aiode",
+      "logo": "logos/aiode.png",
+      "description": "AI music studio built on licensed models of real session players",
+      "themes": [
+        "media"
+      ],
+      "link_type": "website",
+      "pdf": "",
+      "url": "https://aiode.com/",
+      "visible": true
+    },
+    {
+      "name": "AllSet",
+      "logo": "logos/allset.png",
+      "description": "Operating system for live events, connecting production, artists and vendors",
+      "themes": [
+        "media"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/allset.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Arcana",
+      "logo": "logos/arcana.png",
+      "description": "Adaptive instruments that let people with disabilities play music",
+      "themes": [
+        "health",
+        "media"
+      ],
+      "link_type": "website",
+      "pdf": "",
+      "url": "https://www.arcanainstruments.com/",
+      "visible": true
+    },
+    {
+      "name": "Bettear",
+      "logo": "logos/bettear.png",
+      "description": "Venue audio streamed to phones and tuned by AI to each listener's hearing",
+      "themes": [
+        "health",
+        "media"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/bettear.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Echo Hear",
+      "logo": "logos/echo-hear.jpeg",
+      "description": "AI audiologist that runs clinical hearing tests in any room",
+      "themes": [
+        "health"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/echo-hear.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Firewave",
+      "logo": "logos/firewave.png",
+      "description": "Acoustic sensors that detect wildfires by their sound",
+      "themes": [
+        "industry"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/firewave.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "iDarbuka",
+      "logo": "logos/idarbuka.png",
+      "description": "Electronic darbuka with silent practice and AI-guided learning",
+      "themes": [
+        "media"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/idarbuka.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Insignito",
+      "logo": "logos/insignito.png",
+      "description": "Acoustic drone detection and quiet propeller technology",
+      "themes": [
+        "industry"
+      ],
+      "link_type": "website",
+      "pdf": "",
+      "url": "https://www.insignito.com/",
+      "visible": true
+    },
+    {
+      "name": "iovis",
+      "logo": "logos/iovis.png",
+      "description": "Platform for venues and hosts to find, book and promote live music",
+      "themes": [
+        "media"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/iovis.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Mappo",
+      "logo": "logos/mappo.png",
+      "description": "Location-based AI stories for drivers and travelers",
+      "themes": [
+        "media",
+        "industry"
+      ],
+      "link_type": "website",
+      "pdf": "",
+      "url": "https://www.mappo.world/",
+      "visible": true
+    },
+    {
+      "name": "MikaGu",
+      "logo": "logos/mikagu.png",
+      "description": "Acoustic AI monitoring for predictive maintenance of critical equipment",
+      "themes": [
+        "industry"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/mikagu.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Multikol",
+      "logo": "logos/multikol.png",
+      "description": "Voice biometrics and real-time deepfake detection",
+      "themes": [
+        "industry"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/multikol.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Musical Beings",
+      "logo": "logos/musical-beings.png",
+      "description": "Tembo, a hands-on magnetic drum machine and sampler",
+      "themes": [
+        "media"
+      ],
+      "link_type": "website",
+      "pdf": "",
+      "url": "https://www.musicalbeings.com/",
+      "visible": true
+    },
+    {
+      "name": "MyPart",
+      "logo": "logos/mypart.png",
+      "description": "Large Music Model that matches songs to images, video and text",
+      "themes": [
+        "media"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/mypart.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "MyVoice AI",
+      "logo": "logos/myvoice-ai.png",
+      "description": "AI-powered communication platform for non-verbal people",
+      "themes": [
+        "health"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/myvoice-ai.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "NarraHive",
+      "logo": "logos/narrahive.png",
+      "description": "AI that finds the story in raw video footage before editing starts",
+      "themes": [
+        "media"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/narrahive.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "NeuroFi",
+      "logo": "logos/neurofi.png",
+      "description": "Real-time audio processing that supports focus and calm",
+      "themes": [
+        "health"
+      ],
+      "link_type": "website",
+      "pdf": "",
+      "url": "https://www.neurofi.audio/",
+      "visible": true
+    },
+    {
+      "name": "Neurosteer",
+      "logo": "logos/neurosteer.jpg",
+      "description": "Single-electrode EEG brain assessment guided by sound and music",
+      "themes": [
+        "health"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/neurosteer.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Rubato",
+      "logo": "logos/rubato.png",
+      "description": "Music interventions personalized by biometrics for dementia care",
+      "themes": [
+        "health"
+      ],
+      "link_type": "website",
+      "pdf": "",
+      "url": "https://www.rubato.life/",
+      "visible": true
+    },
+    {
+      "name": "Safari Audio",
+      "logo": "logos/safari-audio.png",
+      "description": "Audio plugins and virtual instruments for producers",
+      "themes": [
+        "media"
+      ],
+      "link_type": "website",
+      "pdf": "",
+      "url": "https://safariaudio.com/",
+      "visible": true
+    },
+    {
+      "name": "Snip",
+      "logo": "logos/snip.png",
+      "description": "Structured feedback for music creators from industry mentors",
+      "themes": [
+        "media"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/snip.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "SolCme",
+      "logo": "logos/solcme.png",
+      "description": "Camera-based remote rehabilitation platform",
+      "themes": [
+        "health"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/solcme.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Sonic Edge",
+      "logo": "logos/sonic-edge.png",
+      "description": "Chip-scale micro speakers for earbuds, smart glasses and phones",
+      "themes": [
+        "industry"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/sonic-edge.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Spectants",
+      "logo": "logos/spectants.png",
+      "description": "Point-of-care diagnostics with an acoustic wave sensor",
+      "themes": [
+        "health",
+        "industry"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/spectants.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Sponja",
+      "logo": "logos/sponja.png",
+      "description": "AI that turns B2B webinars into sales pipeline",
+      "themes": [
+        "media"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/sponja.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "Staga",
+      "logo": "logos/staga.png",
+      "description": "Music-based cognitive rehabilitation with a clinician dashboard",
+      "themes": [
+        "health"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/staga.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "TuneMe",
+      "logo": "logos/tuneme.png",
+      "description": "Voice-based stress detection with calming acoustic regulation",
+      "themes": [
+        "health",
+        "industry"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/tuneme.pdf",
+      "url": "",
+      "visible": true
+    },
+    {
+      "name": "William",
+      "logo": "logos/william.png",
+      "description": "AI that softens specific trigger sounds in real time",
+      "themes": [
+        "health",
+        "industry"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/william.pdf",
+      "url": "",
+      "visible": true
+    }
+  ]
+}
