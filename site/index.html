@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | MusicTech Innovation Lab</title>
+<meta name="description" content="Startups in the MusicTech Innovation Lab ecosystem, with a one-pager or website for each company.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio | MusicTech Innovation Lab">
+<meta property="og:description" content="Startups in the MusicTech Innovation Lab ecosystem, with a one-pager or website for each company.">
+<meta name="theme-color" content="#7A1FF5">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- Header band: brand, title, intro. Text here is the default; data/site.json overrides it. -->
+<header class="band" id="band">
+  <div class="wrap">
+    <a class="brand" href="./" id="brand" aria-label="All startups">
+      <img id="brand-logo" alt="" hidden>
+      <span class="mark" id="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><rect x="14" y="16" width="26" height="88" rx="13"/><rect x="80" y="16" width="26" height="88" rx="13"/><rect x="47" y="40" width="26" height="48" rx="13"/></svg>
+      </span>
+      <span class="wm" id="brand-words">
+        <span class="wm1" id="wm1">Musictech</span>
+        <span class="wm2" id="wm2">Innovation Lab</span>
+      </span>
+    </a>
+    <div class="hero-row">
+    <div class="hero" id="hero">
+      <h1 id="title">Our portfolio</h1>
+      <p class="intro" id="intro">Sound and music tech startups in the MusicTech Innovation Lab ecosystem, across three themes. Open a company to see its one-pager or website.</p>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <span class="vh">Search startups</span>
+      <input id="q" type="search" placeholder="Search by name or keyword" autocomplete="off">
+    </label>
+    </div>
+  </div>
+</header>
+
+<!-- Portfolio view -->
+<main id="grid-view">
+  <div class="wrap">
+    <div class="controls" id="controls" hidden>
+      <div class="chips" id="chips" role="group" aria-label="Filter by theme"></div>
+    </div>
+    <div class="grid" id="grid"><p class="status">Loading startups…</p></div>
+    <div class="empty" id="empty" hidden>
+      <p>No startups match this filter.</p>
+      <button class="btn" type="button" id="reset">Show all startups</button>
+    </div>
+  </div>
+</main>
+
+<!-- One-pager view (opened with ?c=company-name) -->
+<section id="viewer-view" hidden>
+  <div class="vbar">
+    <div class="wrap vbar-in">
+      <a class="back" href="./" id="back">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        <span>All startups</span>
+      </a>
+      <div class="who">
+        <span class="who-logo" id="v-logo-box"><img id="v-logo" alt=""></span>
+        <div class="who-txt">
+          <h2 id="v-name"></h2>
+          <p id="v-desc"></p>
+        </div>
+      </div>
+      <div class="acts">
+        <a class="btn" id="v-site" target="_blank" rel="noopener" hidden>
+          <span>Visit website</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M10 8h6v6"/></svg>
+        </a>
+        <a class="btn primary" id="v-dl" download hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>
+          <span>Download PDF</span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="status" id="v-status" role="status">
+      <p id="v-msg">Loading one-pager…</p>
+      <div class="bar" id="v-bar"><i id="v-prog"></i></div>
+      <p id="v-alt" hidden></p>
+    </div>
+    <div class="pages" id="pages"></div>
+  </div>
+</section>
+
+<footer class="foot-site" id="footer">
+  <div class="wrap">
+    <span id="footer-text">MusicTech Innovation Lab</span>
+    <a id="footer-mail" hidden></a>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

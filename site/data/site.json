@@ -1,0 +1,30 @@
+{
+  "page_title": "Portfolio | MusicTech Innovation Lab",
+  "wordmark_main": "Musictech",
+  "wordmark_sub": "Innovation Lab",
+  "header_logo": "",
+  "header_style": "accent",
+  "accent": "#7A1FF5",
+  "title": "Our portfolio",
+  "intro": "Sound and music tech startups in the MusicTech Innovation Lab ecosystem, across three themes. Open a company to see its one-pager or website.",
+  "themes": [
+    {
+      "id": "health",
+      "name": "Health & Wellbeing",
+      "description": "Hearing, neuroscience, longevity, accessibility and care"
+    },
+    {
+      "id": "media",
+      "name": "Media & Entertainment",
+      "description": "Music, studios, video, gaming and the creator economy"
+    },
+    {
+      "id": "industry",
+      "name": "Deep Tech & Industry",
+      "description": "Defense, mobility, climate, infrastructure and smart devices"
+    }
+  ],
+  "sort": "alphabetical",
+  "footer": "MusicTech Innovation Lab",
+  "contact_email": ""
+}

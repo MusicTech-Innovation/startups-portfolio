@@ -1,0 +1,159 @@
+# Pages CMS configuration: defines the admin screens at https://app.pagescms.org
+# Docs: https://pagescms.org/docs/configuration/
+
+media:
+  - name: logos
+    label: Logos
+    input: site/logos
+    output: logos
+    categories: [image]
+    rename: safe
+    maxsize: 1MB
+  - name: pdfs
+    label: One-pagers (PDF)
+    input: site/pdfs
+    output: pdfs
+    extensions: [pdf]
+    rename: safe
+    maxsize: 15MB
+
+content:
+  - name: companies
+    label: Startups
+    type: file
+    path: site/data/companies.json
+    list: true
+    fields:
+      - name: name
+        label: Company name
+        type: string
+        required: true
+      - name: logo
+        label: Logo
+        type: image
+        description: PNG, SVG or JPG on a white or transparent background, about 600 px wide and under 1 MB.
+        options:
+          media: logos
+      - name: description
+        label: Short description
+        type: string
+        description: One line in English, up to 90 characters. Shown under the logo.
+        options:
+          maxlength: 90
+      - name: themes
+        label: Themes
+        type: select
+        description: Pick the main theme. Add a second only when the company clearly fits both.
+        options:
+          multiple: true
+          max: 2
+          values:
+            - { value: health, label: "Health & Wellbeing" }
+            - { value: media, label: "Media & Entertainment" }
+            - { value: industry, label: "Deep Tech & Industry" }
+      - name: link_type
+        label: Clicking the logo opens
+        type: select
+        default: pdf
+        options:
+          values:
+            - { value: pdf, label: "The one-pager (PDF) on its own page" }
+            - { value: website, label: "The company website, in a new tab" }
+      - name: pdf
+        label: One-pager (PDF)
+        type: file
+        description: Needed when clicking opens the one-pager.
+        options:
+          media: pdfs
+          extensions: [pdf]
+      - name: url
+        label: Website
+        type: string
+        description: Full address starting with https:// (needed when clicking opens the website; optional otherwise).
+        pattern:
+          regex: '^(https?://\S+)?$'
+          message: Start the address with https://
+      - name: visible
+        label: Show on the page
+        type: boolean
+        default: true
+        description: Turn off to hide a company without deleting it.
+
+  - name: settings
+    label: Page settings
+    type: file
+    path: site/data/site.json
+    fields:
+      - name: title
+        label: Page heading
+        type: string
+        required: true
+      - name: intro
+        label: Intro text
+        type: text
+      - name: themes
+        label: Themes
+        description: The three filter tiles at the top of the page. Rename them or edit their one-line description here.
+        type: object
+        list:
+          min: 3
+          max: 3
+        fields:
+          - name: id
+            label: ID (used in links, do not change)
+            type: string
+            readonly: true
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: description
+            label: One-line description
+            type: string
+            options:
+              maxlength: 70
+      - name: page_title
+        label: Browser tab title
+        type: string
+      - name: wordmark_main
+        label: Wordmark, first line
+        type: string
+        description: Shown next to the icon when no header logo is uploaded.
+      - name: wordmark_sub
+        label: Wordmark, second line
+        type: string
+      - name: header_logo
+        label: Header logo (optional)
+        type: image
+        description: Replaces the icon and wordmark, for example after the rebrand. On the coloured band use a white or light logo.
+        options:
+          media: logos
+      - name: header_style
+        label: Header style
+        type: select
+        default: accent
+        options:
+          values:
+            - { value: accent, label: "Brand colour band" }
+            - { value: light, label: "White band" }
+      - name: accent
+        label: Brand colour
+        type: string
+        description: Hex colour, for example #7A1FF5
+        pattern:
+          regex: '^#[0-9A-Fa-f]{6}$'
+          message: Use a 6-digit hex colour such as #7A1FF5
+      - name: sort
+        label: Order of startups
+        type: select
+        default: alphabetical
+        options:
+          values:
+            - { value: alphabetical, label: "Alphabetical" }
+            - { value: manual, label: "As ordered in the Startups list" }
+      - name: footer
+        label: Footer text
+        type: string
+      - name: contact_email
+        label: Contact email in the footer (optional)
+        type: string

@@ -1,0 +1,53 @@
+# One-time import: copies the logos, one-pagers and wordmark font from the current site
+# into this repository, then publishes. Run it once, BEFORE changing the DNS record.
+# GitHub: Actions tab > "Import logos and PDFs from the current site" > Run workflow.
+name: Import logos and PDFs from the current site
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Address of the current site
+        default: https://startups.musictech.co.il
+        required: true
+      overwrite:
+        description: Replace files that are already in the repository
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Download and optimise files
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ghostscript
+          pip install --quiet pillow
+          python scripts/import_old_site.py "${{ inputs.source }}" "${{ inputs.overwrite }}"
+
+      - name: Save to the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+          else
+            git commit -m "Import logos and one-pagers from the current site"
+            git push
+          fi
+
+  publish:
+    needs: import
+    uses: ./.github/workflows/deploy.yml
