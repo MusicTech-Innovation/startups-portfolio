@@ -106,6 +106,9 @@ content:
         list:
           min: 3
           max: 3
+          collapsible:
+            collapsed: true
+            summary: "{name}"
         fields:
           - name: id
             label: ID (used in links, do not change)
@@ -147,10 +150,10 @@ content:
       - name: accent
         label: Brand colour
         type: string
-        description: Hex colour, for example #7A1FF5
+        description: "Hex colour, for example #7A1FF5"
         pattern:
           regex: '^#[0-9A-Fa-f]{6}$'
-          message: Use a 6-digit hex colour such as #7A1FF5
+          message: "Use a 6-digit hex colour such as #7A1FF5"
       - name: sort
         label: Order of startups
         type: select
