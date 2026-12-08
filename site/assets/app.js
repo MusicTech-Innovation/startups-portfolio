@@ -243,13 +243,14 @@
   async function renderPdf(c, token) {
     const openRaw = h('a', { href: c.pdf, target: '_blank', rel: 'noopener', text: 'Open the PDF directly' });
     vStatus('Loading one-pager…', { progress: 0 });
-    let doc;
+    let doc, loaded = false;
     try {
       const lib = await loadPdfjs();
       lib.GlobalWorkerOptions.workerSrc = PDFJS_BASE + 'pdf.worker.min.js';
       const task = lib.getDocument({ url: c.pdf, isEvalSupported: false });
-      task.onProgress = ({ loaded, total }) => { if (token === viewerToken && total) vStatus('Loading one-pager…', { progress: loaded / total }); };
+      task.onProgress = (p) => { if (!loaded && token === viewerToken && p.total) vStatus('Loading one-pager…', { progress: p.loaded / p.total }); };
       doc = await task.promise;
+      loaded = true;
     } catch (e) {
       if (token === viewerToken) vStatus('The one-pager couldn’t be shown here.', { alt: [openRaw] });
       return;
