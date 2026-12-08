@@ -59,6 +59,25 @@ content:
                   - { value: health, label: "Health & Wellbeing" }
                   - { value: media, label: "Media & Entertainment" }
                   - { value: industry, label: "Deep Tech & Industry" }
+            - name: exit_type
+              label: Exit
+              type: select
+              description: Leave empty for an active company. Shown as a band under the logo.
+              options:
+                values:
+                  - { value: acquired, label: "Acquired, still operates under its own name" }
+                  - { value: merged, label: "Exit, merged into the acquiring company" }
+            - name: acquirer
+              label: Acquired by
+              type: string
+              description: The acquiring company, for example BandLab.
+            - name: exit_year
+              label: Year of the deal
+              type: string
+              description: Optional, for example 2026.
+              pattern:
+                regex: '^([0-9]{4})?$'
+                message: Use a 4-digit year
             - name: link_type
               label: Clicking the logo opens
               type: select

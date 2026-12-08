@@ -36,6 +36,11 @@
   let SITE = {}, ALL = [], THEMES = [], gridScroll = 0, viewerToken = 0;
   const state = { theme: 'all', q: '' };
   const themeName = id => (THEMES.find(t => t.id === id) || {}).name || '';
+  // Exit band text: "Acquired by BandLab in 2026" or "Now part of Ondas since 2026".
+  const exitText = e => !e ? '' : e.type === 'merged'
+    ? (e.by ? `Now part of ${e.by}` : 'Exit') + (e.year ? ` since ${e.year}` : '')
+    : (e.by ? `Acquired by ${e.by}` : 'Acquired') + (e.year ? ` in ${e.year}` : '');
+  const TROPHY = '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 6h3a3 3 0 0 1-3 4M7 6H4a3 3 0 0 0 3 4"/>';
 
   async function getJSON(path) {
     const r = await fetch(path, { cache: 'no-cache' });
@@ -67,7 +72,10 @@
       let kind = c.link_type === 'website' ? 'website' : 'pdf';
       if (kind === 'pdf' && !pdf) kind = url ? 'website' : 'none';
       if (kind === 'website' && !url) kind = pdf ? 'pdf' : 'none';
-      return { name: String(c.name).trim(), slug, logo: asset(c.logo), description: String(c.description || '').trim(), themes, pdf, url, kind };
+      const exitType = ['acquired', 'merged'].includes(c.exit_type) ? c.exit_type : '';
+      const year = String(c.exit_year || '').trim();
+      const exit = exitType ? { type: exitType, by: String(c.acquirer || '').trim(), year: /^\d{4}$/.test(year) ? year : '' } : null;
+      return { name: String(c.name).trim(), slug, logo: asset(c.logo), description: String(c.description || '').trim(), themes, pdf, url, kind, exit };
     });
     if (SITE.sort !== 'manual') ALL.sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
 
@@ -126,6 +134,7 @@
       logo.append(img);
     } else fallback();
 
+    const band = c.exit ? h('span', { class: 'exit', 'data-type': c.exit.type }, icon(TROPHY), h('span', { text: exitText(c.exit) })) : null;
     const tags = h('span', { class: 'tags' }, ...c.themes.map(t => h('span', { class: 'tag', 'data-t': t, text: themeName(t) })));
     let kind = null;
     if (c.kind === 'pdf') kind = h('span', { class: 'kind' }, icon(DOC), 'One-pager');
@@ -135,10 +144,10 @@
       c.description ? h('span', { class: 'ds', text: c.description }) : null,
       tags);
 
-    if (c.kind === 'none') return h('div', { class: 'card' }, logo, meta);
+    if (c.kind === 'none') return h('div', { class: 'card' }, logo, band, meta);
     const a = c.kind === 'website'
-      ? h('a', { class: 'card', href: c.url, target: '_blank', rel: 'noopener', 'aria-label': `${c.name}, website (opens in a new tab)` }, logo, meta)
-      : h('a', { class: 'card', href: '?c=' + encodeURIComponent(c.slug), 'aria-label': `${c.name}, one-pager` }, logo, meta);
+      ? h('a', { class: 'card', href: c.url, target: '_blank', rel: 'noopener', 'aria-label': `${c.name}, website (opens in a new tab)` }, logo, band, meta)
+      : h('a', { class: 'card', href: '?c=' + encodeURIComponent(c.slug), 'aria-label': `${c.name}, one-pager` }, logo, band, meta);
     if (c.kind === 'pdf') a.addEventListener('click', e => {
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
       e.preventDefault(); gridScroll = window.scrollY;
@@ -158,10 +167,11 @@
     if (!ALL.length) $('grid').replaceChildren(h('p', { class: 'status', text: 'No startups have been added yet.' }));
     for (const b of $('chips').children) b.setAttribute('aria-pressed', String(b.dataset.id === state.theme));
     const th = THEMES.find(t => t.id === state.theme);
+    const exits = ALL.filter(c => c.exit).length;
     $('count').textContent = th
       ? `${list.length} of ${ALL.length} startups in ${th.name}`
       : q ? `${list.length} of ${ALL.length} startups match your search`
-      : `${ALL.length} startups across ${THEMES.length} themes`;
+      : `${ALL.length} startups across ${THEMES.length} themes` + (exits ? `, including ${exits} ${exits === 1 ? 'exit' : 'exits'}` : '');
   }
 
   function syncUrl() {
@@ -226,7 +236,7 @@
     }
     document.title = `${c.name} one-pager | ${SITE.page_title || ''}`.replace(/ \| $/, '');
     $('v-name').textContent = c.name;
-    $('v-desc').textContent = c.description;
+    $('v-desc').textContent = c.exit ? [exitText(c.exit) + '.', c.description].join(' ').trim() : c.description;
     $('v-logo-box').hidden = !c.logo;
     if (c.logo) { $('v-logo').src = c.logo; $('v-logo').alt = c.name + ' logo'; }
     $('v-site').hidden = !c.url; if (c.url) $('v-site').href = c.url;

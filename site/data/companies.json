@@ -9,7 +9,10 @@
       ],
       "link_type": "website",
       "url": "https://aiode.com/",
-      "visible": true
+      "visible": true,
+      "exit_type": "acquired",
+      "acquirer": "BandLab",
+      "exit_year": "2026"
     },
     {
       "name": "AllSet",
@@ -88,7 +91,10 @@
       ],
       "link_type": "website",
       "url": "https://www.insignito.com/",
-      "visible": true
+      "visible": true,
+      "exit_type": "acquired",
+      "acquirer": "Ondas",
+      "exit_year": "2026"
     },
     {
       "name": "iovis",
