@@ -304,6 +304,17 @@
       "visible": true
     },
     {
+      "name": "Audisea",
+      "logo": "logos/audisea-logopos.png",
+      "description": "AI-driven underwater acoustic monitoring that protects offshore assets and shorelines",
+      "themes": [
+        "industry"
+      ],
+      "link_type": "website",
+      "url": "https://www.linkedin.com/company/audisea-ai",
+      "visible": true
+    },
+    {
       "name": "William",
       "logo": "logos/william.png",
       "description": "AI that softens specific trigger sounds in real time",
@@ -313,17 +324,6 @@
       ],
       "link_type": "pdf",
       "pdf": "pdfs/william.pdf",
-      "visible": true
-    },
-    {
-      "name": "Audisea",
-      "logo": "logos/audisea-logopos.png",
-      "description": "AI-driven underwater acoustic monitoring that protects offshore assets and shorelines",
-      "themes": [
-        "industry"
-      ],
-      "link_type": "website",
-      "url": "https://www.linkedin.com/company/audisea-ai",
       "visible": true
     }
   ]
