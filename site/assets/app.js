@@ -75,7 +75,8 @@
       const exitType = ['acquired', 'merged'].includes(c.exit_type) ? c.exit_type : '';
       const year = String(c.exit_year || '').trim();
       const exit = exitType ? { type: exitType, by: String(c.acquirer || '').trim(), year: /^\d{4}$/.test(year) ? year : '' } : null;
-      return { name: String(c.name).trim(), slug, logo: asset(c.logo), description: String(c.description || '').trim(), themes, pdf, url, kind, exit };
+      const logoBg = /^#[0-9A-Fa-f]{6}$/.test(String(c.logo_bg || '').trim()) ? String(c.logo_bg).trim() : '';
+      return { name: String(c.name).trim(), slug, logo: asset(c.logo), logoBg, description: String(c.description || '').trim(), themes, pdf, url, kind, exit };
     });
     if (SITE.sort !== 'manual') ALL.sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
 
@@ -126,7 +127,8 @@
   }
 
   function card(c) {
-    const logo = h('span', { class: 'logo' });
+    const logo = h('span', { class: c.logoBg ? 'logo filled' : 'logo' });
+    if (c.logoBg) logo.style.background = c.logoBg;
     const fallback = () => logo.replaceChildren(h('span', { class: 'fb', text: c.name }));
     if (c.logo) {
       const img = h('img', { src: c.logo, alt: c.name + ' logo', loading: 'lazy', decoding: 'async' });
