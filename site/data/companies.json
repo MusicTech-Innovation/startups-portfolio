@@ -334,7 +334,7 @@
     },
     {
       "name": "Momentis",
-      "logo": "logos/momentis-logo.png",
+      "description": "AI that turns the lines fans quote in creators' videos into merch, stores and promo reels.",
       "themes": [
         "media"
       ],
