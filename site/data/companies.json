@@ -331,6 +331,16 @@
       "link_type": "pdf",
       "pdf": "pdfs/william.pdf",
       "visible": true
+    },
+    {
+      "name": "Momentis",
+      "logo": "logos/momentis-logo.png",
+      "themes": [
+        "media"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/momentis-creators-one-pager.pdf",
+      "visible": true
     }
   ]
 }
