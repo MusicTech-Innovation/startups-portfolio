@@ -42,6 +42,13 @@ content:
               description: PNG, SVG or JPG on a white or transparent background, about 600 px wide and under 1 MB.
               options:
                 media: logos
+            - name: logo_bg
+              label: Logo tile colour (optional)
+              type: string
+              description: "Only for a logo that comes on a dark or coloured box: enter the box colour, for example #000000, and the whole tile takes it. Leave empty for a white tile."
+              pattern:
+                regex: '^(#[0-9A-Fa-f]{6})?$'
+                message: "Use a 6-digit hex colour such as #000000, or leave empty"
             - name: description
               label: Short description
               type: string

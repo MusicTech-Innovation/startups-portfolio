@@ -177,6 +177,7 @@
     {
       "name": "NarraHive",
       "logo": "logos/narrahive.png",
+      "logo_bg": "#010101",
       "description": "AI that finds the story in raw video footage before editing starts",
       "themes": [
         "media"
@@ -289,6 +290,7 @@
     {
       "name": "Staga",
       "logo": "logos/staga.png",
+      "logo_bg": "#1C1A52",
       "description": "Music-based cognitive rehabilitation with a clinician dashboard",
       "themes": [
         "health"
@@ -300,6 +302,7 @@
     {
       "name": "TuneMe",
       "logo": "logos/tuneme.png",
+      "logo_bg": "#000000",
       "description": "Voice-based stress detection with calming acoustic regulation",
       "themes": [
         "health",
@@ -323,6 +326,7 @@
     {
       "name": "William",
       "logo": "logos/william.png",
+      "logo_bg": "#010A27",
       "description": "AI that softens specific trigger sounds in real time",
       "themes": [
         "health",
@@ -334,6 +338,7 @@
     },
     {
       "name": "Momentis",
+      "logo": "logos/momentis-logo.svg",
       "description": "AI that turns the lines fans quote in creators' videos into merch, stores and promo reels.",
       "themes": [
         "media"
