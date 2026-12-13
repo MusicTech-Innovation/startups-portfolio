@@ -291,12 +291,12 @@
       "name": "Staga",
       "logo": "logos/staga.png",
       "logo_bg": "#1C1A52",
-      "description": "Music-based cognitive rehabilitation with a clinician dashboard",
+      "description": "Unlocking Cognitive Longevity Through Music",
       "themes": [
         "health"
       ],
       "link_type": "pdf",
-      "pdf": "pdfs/staga.pdf",
+      "pdf": "pdfs/business-flyer-2.pdf",
       "visible": true
     },
     {
