@@ -38,6 +38,17 @@
       "visible": true
     },
     {
+      "name": "Artitura",
+      "logo": "logos/artitura.png",
+      "description": "AI assistant that turns recordings and PDFs into editable charts musicians play on stage",
+      "themes": [
+        "media"
+      ],
+      "link_type": "pdf",
+      "pdf": "pdfs/artitura-one-pager.pdf",
+      "visible": true
+    },
+    {
       "name": "Bettear",
       "logo": "logos/bettear.png",
       "description": "Venue audio streamed to phones and tuned by AI to each listener's hearing",
@@ -120,14 +131,15 @@
       "visible": true
     },
     {
-      "name": "MikaGu",
-      "logo": "logos/mikagu.png",
-      "description": "Acoustic AI monitoring for predictive maintenance of critical equipment",
+      "name": "Wave",
+      "logo": "logos/wave.png",
+      "description": "Acoustic edge AI that detects early faults in critical infrastructure and data centers",
       "themes": [
         "industry"
       ],
-      "link_type": "pdf",
+      "link_type": "website",
       "pdf": "pdfs/mikagu.pdf",
+      "url": "https://wave-labs.ai",
       "visible": true
     },
     {
